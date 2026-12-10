@@ -1,13 +1,13 @@
 {
   "schema": "hsr-wiki-search-index-report-v1",
-  "generated_at": "2026-12-11T01:54:35+09:00",
+  "generated_at": "2026-12-11T04:43:02+09:00",
   "page_count": 523,
   "registered_term_count": 651,
   "suggestion_count": 913,
-  "term_count": 94535,
+  "term_count": 94537,
   "shard_count": 128,
   "largest_shard_bytes": 43591,
-  "total_index_bytes": 5045017,
+  "total_index_bytes": 5045279,
   "notes": [
     "Autocomplete covers registered titles and aliases; non-public terms link to document-status.html anchors.",
     "search_terms stay in full-text ranking and do not enter autocomplete.",
