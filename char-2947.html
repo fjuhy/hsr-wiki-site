@@ -129,6 +129,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   text-decoration: none;
 }
 .theme-toggle { cursor: pointer; min-width: 38px; }
+.top-links a.top-donate { border-color: var(--accent); background: var(--accent-soft); color: var(--accent-ink); font-weight: 700; }
+.top-links a.top-donate:hover { background: var(--accent); color: var(--paper); }
+.site-footer { max-width: 1180px; margin: 0 auto; padding: 18px 24px 30px; font-size: 13px; color: var(--muted); text-align: right; }
+.site-footer a { color: var(--muted); }
 .top-links a:hover, .theme-toggle:hover { background: var(--accent-soft); }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 .layout {
@@ -564,6 +568,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 @media (max-width: 520px) {
   .site-header-inner { padding: 10px 12px; gap: 10px; }
   .brand small { display: none; }
+  .top-links { gap: 6px; }
   .top-links a { padding: 7px 8px; }
   .home-hero h1 { font-size: 33px; }
   .article-body { padding-bottom: 32px; }
@@ -597,7 +602,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
       </section>
     </div>
   </div>
-</search><nav class="top-links" aria-label="상단 링크"><a href="categories.html">카테고리</a><a href="document-status.html">문서 현황</a><a href="document-request.html">문서 요청</a><a href="usage.html">이용 안내</a><button class="theme-toggle" type="button" data-theme-toggle aria-label="테마 전환" aria-pressed="false">◐</button></nav></div></header>
+</search><nav class="top-links" aria-label="상단 링크"><a href="categories.html">카테고리</a><a href="document-status.html">문서 현황</a><a href="document-request.html">문서 요청</a><a href="usage.html">이용 안내</a><a class="top-donate" href="donate.html">후원</a><button class="theme-toggle" type="button" data-theme-toggle aria-label="테마 전환" aria-pressed="false">◐</button></nav></div></header>
 <main class="layout">
   <aside class="sidebar"><h2>카테고리</h2><nav class="queue-list"><div class="category-nav-special"><a href="all-documents.html"><span>전체 문서 목록</span></a></div>
 <div class="category-nav-group"><a class="category-nav-parent" href="category-people.html" aria-current="page"><span>인물</span></a><a class="category-nav-child" href="category-people-astral-express.html"><span>은하열차·무명객</span></a>
@@ -751,6 +756,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 </div>
   </article>
 </main>
+<footer class="site-footer" data-pagefind-ignore><a href="donate.html">후원</a></footer>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-KZ4CGKLS43"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
