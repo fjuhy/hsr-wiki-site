@@ -1,12 +1,12 @@
 {
   "schema": "hsr-wiki-static-site-manifest-v1",
-  "generated_at": "2026-12-12T13:19:04+09:00",
+  "generated_at": "2026-12-12T16:05:36+09:00",
   "site_base_url_configured": true,
   "page_count": 524,
   "registered_term_count": 652,
   "html_count": 609,
   "file_count": 628,
-  "total_bytes": 31775227,
+  "total_bytes": 31776091,
   "critical_assets": {
     "assets/wiki-search.js": {
       "exists": true,
